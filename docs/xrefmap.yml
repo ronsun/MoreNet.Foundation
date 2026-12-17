@@ -333,6 +333,95 @@ references:
   fullName.vb: MoreNet.Foundation.Conventions.ISequentialOrderable(Of T).SequentialOrderBy
   nameWithType: ISequentialOrderable<T>.SequentialOrderBy
   nameWithType.vb: ISequentialOrderable(Of T).SequentialOrderBy
+- uid: MoreNet.Foundation.DataAnnotations
+  name: MoreNet.Foundation.DataAnnotations
+  href: api/MoreNet.Foundation.DataAnnotations.html
+  commentId: N:MoreNet.Foundation.DataAnnotations
+  fullName: MoreNet.Foundation.DataAnnotations
+  nameWithType: MoreNet.Foundation.DataAnnotations
+- uid: MoreNet.Foundation.DataAnnotations.DigitsAttribute
+  name: DigitsAttribute
+  href: api/MoreNet.Foundation.DataAnnotations.DigitsAttribute.html
+  commentId: T:MoreNet.Foundation.DataAnnotations.DigitsAttribute
+  fullName: MoreNet.Foundation.DataAnnotations.DigitsAttribute
+  nameWithType: DigitsAttribute
+- uid: MoreNet.Foundation.DataAnnotations.DigitsAttribute.#ctor(System.Int32,System.Int32)
+  name: DigitsAttribute(int, int)
+  href: api/MoreNet.Foundation.DataAnnotations.DigitsAttribute.html#MoreNet_Foundation_DataAnnotations_DigitsAttribute__ctor_System_Int32_System_Int32_
+  commentId: M:MoreNet.Foundation.DataAnnotations.DigitsAttribute.#ctor(System.Int32,System.Int32)
+  name.vb: New(Integer, Integer)
+  fullName: MoreNet.Foundation.DataAnnotations.DigitsAttribute.DigitsAttribute(int, int)
+  fullName.vb: MoreNet.Foundation.DataAnnotations.DigitsAttribute.New(Integer, Integer)
+  nameWithType: DigitsAttribute.DigitsAttribute(int, int)
+  nameWithType.vb: DigitsAttribute.New(Integer, Integer)
+- uid: MoreNet.Foundation.DataAnnotations.DigitsAttribute.#ctor*
+  name: DigitsAttribute
+  href: api/MoreNet.Foundation.DataAnnotations.DigitsAttribute.html#MoreNet_Foundation_DataAnnotations_DigitsAttribute__ctor_
+  commentId: Overload:MoreNet.Foundation.DataAnnotations.DigitsAttribute.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: MoreNet.Foundation.DataAnnotations.DigitsAttribute.DigitsAttribute
+  fullName.vb: MoreNet.Foundation.DataAnnotations.DigitsAttribute.New
+  nameWithType: DigitsAttribute.DigitsAttribute
+  nameWithType.vb: DigitsAttribute.New
+- uid: MoreNet.Foundation.DataAnnotations.DigitsAttribute.FormatErrorMessage(System.String)
+  name: FormatErrorMessage(string)
+  href: api/MoreNet.Foundation.DataAnnotations.DigitsAttribute.html#MoreNet_Foundation_DataAnnotations_DigitsAttribute_FormatErrorMessage_System_String_
+  commentId: M:MoreNet.Foundation.DataAnnotations.DigitsAttribute.FormatErrorMessage(System.String)
+  name.vb: FormatErrorMessage(String)
+  fullName: MoreNet.Foundation.DataAnnotations.DigitsAttribute.FormatErrorMessage(string)
+  fullName.vb: MoreNet.Foundation.DataAnnotations.DigitsAttribute.FormatErrorMessage(String)
+  nameWithType: DigitsAttribute.FormatErrorMessage(string)
+  nameWithType.vb: DigitsAttribute.FormatErrorMessage(String)
+- uid: MoreNet.Foundation.DataAnnotations.DigitsAttribute.FormatErrorMessage*
+  name: FormatErrorMessage
+  href: api/MoreNet.Foundation.DataAnnotations.DigitsAttribute.html#MoreNet_Foundation_DataAnnotations_DigitsAttribute_FormatErrorMessage_
+  commentId: Overload:MoreNet.Foundation.DataAnnotations.DigitsAttribute.FormatErrorMessage
+  isSpec: "True"
+  fullName: MoreNet.Foundation.DataAnnotations.DigitsAttribute.FormatErrorMessage
+  nameWithType: DigitsAttribute.FormatErrorMessage
+- uid: MoreNet.Foundation.DataAnnotations.DigitsAttribute.FractionLength
+  name: FractionLength
+  href: api/MoreNet.Foundation.DataAnnotations.DigitsAttribute.html#MoreNet_Foundation_DataAnnotations_DigitsAttribute_FractionLength
+  commentId: P:MoreNet.Foundation.DataAnnotations.DigitsAttribute.FractionLength
+  fullName: MoreNet.Foundation.DataAnnotations.DigitsAttribute.FractionLength
+  nameWithType: DigitsAttribute.FractionLength
+- uid: MoreNet.Foundation.DataAnnotations.DigitsAttribute.FractionLength*
+  name: FractionLength
+  href: api/MoreNet.Foundation.DataAnnotations.DigitsAttribute.html#MoreNet_Foundation_DataAnnotations_DigitsAttribute_FractionLength_
+  commentId: Overload:MoreNet.Foundation.DataAnnotations.DigitsAttribute.FractionLength
+  isSpec: "True"
+  fullName: MoreNet.Foundation.DataAnnotations.DigitsAttribute.FractionLength
+  nameWithType: DigitsAttribute.FractionLength
+- uid: MoreNet.Foundation.DataAnnotations.DigitsAttribute.IntegerLength
+  name: IntegerLength
+  href: api/MoreNet.Foundation.DataAnnotations.DigitsAttribute.html#MoreNet_Foundation_DataAnnotations_DigitsAttribute_IntegerLength
+  commentId: P:MoreNet.Foundation.DataAnnotations.DigitsAttribute.IntegerLength
+  fullName: MoreNet.Foundation.DataAnnotations.DigitsAttribute.IntegerLength
+  nameWithType: DigitsAttribute.IntegerLength
+- uid: MoreNet.Foundation.DataAnnotations.DigitsAttribute.IntegerLength*
+  name: IntegerLength
+  href: api/MoreNet.Foundation.DataAnnotations.DigitsAttribute.html#MoreNet_Foundation_DataAnnotations_DigitsAttribute_IntegerLength_
+  commentId: Overload:MoreNet.Foundation.DataAnnotations.DigitsAttribute.IntegerLength
+  isSpec: "True"
+  fullName: MoreNet.Foundation.DataAnnotations.DigitsAttribute.IntegerLength
+  nameWithType: DigitsAttribute.IntegerLength
+- uid: MoreNet.Foundation.DataAnnotations.DigitsAttribute.IsValid(System.Object)
+  name: IsValid(object)
+  href: api/MoreNet.Foundation.DataAnnotations.DigitsAttribute.html#MoreNet_Foundation_DataAnnotations_DigitsAttribute_IsValid_System_Object_
+  commentId: M:MoreNet.Foundation.DataAnnotations.DigitsAttribute.IsValid(System.Object)
+  name.vb: IsValid(Object)
+  fullName: MoreNet.Foundation.DataAnnotations.DigitsAttribute.IsValid(object)
+  fullName.vb: MoreNet.Foundation.DataAnnotations.DigitsAttribute.IsValid(Object)
+  nameWithType: DigitsAttribute.IsValid(object)
+  nameWithType.vb: DigitsAttribute.IsValid(Object)
+- uid: MoreNet.Foundation.DataAnnotations.DigitsAttribute.IsValid*
+  name: IsValid
+  href: api/MoreNet.Foundation.DataAnnotations.DigitsAttribute.html#MoreNet_Foundation_DataAnnotations_DigitsAttribute_IsValid_
+  commentId: Overload:MoreNet.Foundation.DataAnnotations.DigitsAttribute.IsValid
+  isSpec: "True"
+  fullName: MoreNet.Foundation.DataAnnotations.DigitsAttribute.IsValid
+  nameWithType: DigitsAttribute.IsValid
 - uid: MoreNet.Foundation.Extensions
   name: MoreNet.Foundation.Extensions
   href: api/MoreNet.Foundation.Extensions.html

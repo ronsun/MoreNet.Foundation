@@ -158,6 +158,34 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/MoreNet.Foundation.DataAnnotations.DigitsAttribute.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MoreNet.Foundation.DataAnnotations.DigitsAttribute.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "MoreNet.Foundation.DataAnnotations.DigitsAttribute",
+      "Summary": "<p sourcefile=\"api/MoreNet.Foundation.DataAnnotations.DigitsAttribute.yml\" sourcestartlinenumber=\"1\">Validates the maximum number of integer digits and fraction digits (decimal places) of a number,\nfor example <code>[Digits(integerLength: 3, fractionLength: 1)]</code> accepts 123.4 and rejects 123.45.\nThe sign and trailing zeros (123.40) are not counted.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/MoreNet.Foundation.DataAnnotations.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MoreNet.Foundation.DataAnnotations.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "MoreNet.Foundation.DataAnnotations",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/MoreNet.Foundation.Extensions.DataRecordExtensions.yml",
       "output": {
         ".html": {

@@ -119,6 +119,23 @@ public ApiResponse DeleteProduct(long id)
 }
 ```
 
+### `DigitsAttribute`
+
+A validation attribute that limits the maximum number of integer digits and decimal places.
+
+```csharp
+public sealed class ProductRequest
+{
+    // Accepts 999.99, -999.99 and 1.500; rejects 1000 and 1.234.
+    [Digits(integerLength: 3, fractionLength: 2)]
+    public decimal? Price { get; set; }
+}
+```
+
+Notes:
+- Currently only `decimal` and `decimal?` are supported.
+- To validate integer types, use `RangeAttribute` instead.
+
 ### `TextElementString`
 
 Provides text element functions by using the built-in `TextElementEnumerator`.
